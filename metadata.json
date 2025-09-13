@@ -1,0 +1,8 @@
+{
+  "name": "Seva Pose",
+  "description": "Aplikasi ganti outfit dan pose",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "prompt": ""
+}
